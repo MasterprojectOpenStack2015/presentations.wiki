@@ -1,4 +1,5 @@
 Headless installation of Ubuntu
 -------------------------------
 
-http://ubuntuforums.org/showthread.php?t=1179982&highlight=install+headless+server
+[Iso burner for Windows](http://ubuntuforums.org/showthread.php?t=1179982&highlight=install+headless+server)
+[File Modificaions for autoinstall](http://ubuntuforums.org/showthread.php?t=1179982&highlight=install+headless+server)
